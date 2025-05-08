@@ -1,2 +1,1 @@
-There is no testcontainers module for CouchBase
-- https://testcontainers.com/modules/couchbase/
+There is no [testcontainers module](https://testcontainers.com/modules/couchbase/) for CouchBase
